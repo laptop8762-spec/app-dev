@@ -1,2 +1,1 @@
-# app-dev
-My first repository
+Interstellar is a 2014 science fiction film directed by Christopher Nolan about a crew of astronauts who travel through a wormhole to find a new habitable planet for humanity. Set in a dystopian future where Earth is dying from blight and famine
